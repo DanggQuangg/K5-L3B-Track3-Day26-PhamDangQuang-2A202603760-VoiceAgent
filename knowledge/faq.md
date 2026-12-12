@@ -1,34 +1,55 @@
-# Knowledge base mẫu — Voice Agent cơ bản
+# TechMart VN — Câu hỏi thường gặp (FAQ)
 
-Mỗi mục bắt đầu bằng "## Câu hỏi". Phần bên dưới là câu trả lời mà agent được phép dùng.
-Học viên thay file này bằng tài liệu của domain mình chọn (tối thiểu 15 mục).
+## Thời gian làm việc và hỗ trợ khách hàng?
+Cửa hàng TechMart VN mở cửa từ 8 giờ 30 sáng đến 9 giờ 30 tối tất cả các ngày trong tuần, kể cả thứ Bảy và Chủ nhật. Tổng đài chăm sóc khách hàng hoạt động từ 8 giờ sáng đến 10 giờ tối.
 
-## Voice agent là gì?
-Voice agent là hệ thống trò chuyện bằng giọng nói: nghe người dùng nói, hiểu ý định, có thể gọi công cụ để lấy thông tin, rồi trả lời lại bằng giọng nói theo thời gian thực.
+## Các hình thức thanh toán và trả tiền bằng ví điện tử?
+Bạn có thể thanh toán khi nhận hàng COD, chuyển khoản ngân hàng qua mã QR, thẻ ATM nội địa, thẻ tín dụng Visa hoặc Mastercard, và các ví điện tử như MoMo, ZaloPay, VNPay.
 
-## Pipeline cascade STT LLM TTS hoạt động như thế nào?
-Pipeline cascade gồm ba bước nối tiếp. Speech-to-Text chuyển giọng nói thành văn bản, mô hình ngôn ngữ LLM đọc văn bản và tạo câu trả lời, sau đó Text-to-Speech đọc câu trả lời thành giọng nói. Ưu điểm là dễ thay từng thành phần và dễ debug.
+## Phí vận chuyển và thời gian giao hàng?
+Đơn hàng từ 500 nghìn đồng trở lên được miễn phí vận chuyển toàn quốc. Đơn hàng dưới 500 nghìn đồng có phí ship đồng giá 25 nghìn đồng. Thời gian giao hàng tiêu chuẩn từ 1 đến 2 ngày tại nội thành và 3 đến 5 ngày tại các tỉnh khác.
 
-## Speech-to-Text STT là gì?
-Speech-to-Text, hay nhận dạng giọng nói, là mô hình chuyển âm thanh thành văn bản. Ví dụ Whisper, GPT-4o Transcribe hoặc Deepgram Nova. Chất lượng STT ảnh hưởng trực tiếp tới việc agent hiểu đúng câu hỏi.
+## Giao hàng hỏa tốc nhận hàng gấp trong ngày như thế nào?
+Dịch vụ giao hàng hỏa tốc áp dụng tại nội thành Hà Nội và Thành phố Hồ Chí Minh cho đơn đặt trước 4 giờ chiều. Thời gian nhận hàng từ 2 đến 4 giờ sau khi xác nhận, với phụ phí 35 nghìn đồng.
 
-## Text-to-Speech TTS là gì?
-Text-to-Speech là mô hình tổng hợp giọng nói từ văn bản. Có thể chỉnh giọng đọc, tốc độ và phong cách. TTS dạng streaming giúp phát âm thanh ngay khi có câu đầu tiên, giảm thời gian chờ.
+## Kiểm tra và theo dõi tình trạng đơn hàng ở đâu?
+Bạn vào mục Đơn hàng của tôi trên website hoặc ứng dụng TechMart, hoặc nhập mã đơn hàng và số điện thoại tại trang Tra cứu vận đơn để xem trạng thái giao hàng theo thời gian thực.
 
-## VAD phát hiện giọng nói là gì?
-VAD, viết tắt của Voice Activity Detection, xác định lúc nào người dùng đang nói và lúc nào im lặng. Dự án này dùng Silero VAD. Tham số stop secs quyết định im lặng bao lâu thì coi là người dùng đã nói xong.
+## Có được kiểm tra hàng trước khi thanh toán không?
+Bạn được mở hộp kiểm tra ngoại quan, đối chiếu đúng mẫu mã, màu sắc và phụ kiện đi kèm trước khi thanh toán cho shipper. Tuy nhiên không hỗ trợ bật nguồn dùng thử trước khi nhận hàng.
 
-## Độ trễ latency trong voice agent là gì?
-Độ trễ là khoảng thời gian từ lúc người dùng ngừng nói đến lúc nghe được âm thanh đầu tiên của bot. Hội thoại tự nhiên cần độ trễ dưới khoảng một giây. Độ trễ gồm thời gian chờ VAD, STT, thời gian ra token đầu tiên của LLM và thời gian ra âm thanh đầu tiên của TTS.
+## Hủy đơn hàng đã đặt như thế nào?
+Bạn có thể tự hủy đơn trong mục Đơn hàng của tôi nếu đơn đang ở trạng thái Chờ xác nhận. Khi đơn đã bàn giao cho đơn vị vận chuyển, vui lòng gọi tổng đài 1900 6868 để được hỗ trợ hủy hoặc từ chối nhận hàng.
 
-## Làm sao để giảm độ trễ?
-Có thể giảm stop secs của VAD, chọn model LLM nhỏ và nhanh, giới hạn số token trả lời, dùng TTS streaming và đặt server gần người dùng. Đổi lại, stop secs quá nhỏ sẽ dễ cắt ngang khi người dùng ngập ngừng.
+## Chính sách đổi trả và đổi mới sản phẩm lỗi trong bao lâu?
+TechMart hỗ trợ đổi mới 1 đổi 1 trong vòng 15 ngày đầu nếu sản phẩm có lỗi phần cứng từ nhà sản xuất. Với nhu cầu đổi trả không do lỗi, bạn được đổi sang sản phẩm khác trong 7 ngày với điều kiện còn nguyên seal.
 
-## Barge-in hay ngắt lời là gì?
-Barge-in là khả năng người dùng nói chen ngang khi bot đang nói. Khi phát hiện người dùng nói, bot dừng phát âm thanh và lắng nghe câu mới. Trong dự án này bật tắt bằng biến ALLOW INTERRUPTIONS.
+## Điều kiện để trả lại hàng và đổi trả miễn phí?
+Sản phẩm đổi trả phải còn nguyên vẹn, không trầy xước hay rơi vỡ, đầy đủ hộp, phụ kiện, quà tặng kèm theo và hóa đơn mua hàng hoặc số điện thoại bảo hành điện tử.
 
-## Function calling giúp gì cho voice agent?
-Function calling cho phép LLM gọi công cụ như tra cứu tài liệu, kiểm tra đơn hàng hay đặt lịch. Nhờ vậy câu trả lời dựa trên dữ liệu thật thay vì mô hình tự đoán, giảm hiện tượng bịa thông tin.
+## Hoàn tiền mất bao lâu sau khi trả hàng?
+Sau khi kho xác nhận đã nhận và kiểm tra hàng trả về đạt yêu cầu, tiền hoàn qua ví điện tử hoặc chuyển khoản sẽ về tài khoản trong 1 đến 3 ngày làm việc. Hoàn tiền qua thẻ tín dụng mất từ 5 đến 7 ngày làm việc tùy ngân hàng.
 
-## Pipecat là gì?
-Pipecat là framework mã nguồn mở bằng Python để xây dựng voice agent thời gian thực. Pipecat ghép các thành phần như transport, STT, LLM, TTS thành một pipeline và hỗ trợ nhiều nhà cung cấp dịch vụ khác nhau.
+## Chính sách bảo hành sản phẩm chính hãng?
+Tất cả sản phẩm tại TechMart đều được bảo hành chính hãng từ 12 đến 24 tháng tùy dòng máy. Thời hạn bảo hành được kích hoạt điện tử theo số điện thoại mua hàng kể từ ngày nhận sản phẩm.
+
+## Gửi bảo hành và sửa chữa máy ở đâu, cần mang gì?
+Bạn có thể mang sản phẩm đến bất kỳ chi nhánh TechMart nào gần nhất hoặc trung tâm bảo hành ủy quyền của hãng. Khi đi chỉ cần đọc số điện thoại mua hàng hoặc mang theo phiếu bảo hành nếu có.
+
+## Xuất hóa đơn VAT cho công ty như thế nào?
+Khi đặt hàng, bạn chọn mục Yêu cầu xuất hóa đơn công ty và điền tên doanh nghiệp, mã số thuế, địa chỉ và email nhận hóa đơn. Hóa đơn điện tử VAT sẽ được gửi qua email trong vòng 24 giờ sau khi đơn giao thành công.
+
+## Ưu đãi thành viên và tích điểm thưởng?
+Mỗi 100 nghìn đồng chi tiêu tại TechMart được tích 1 điểm thưởng, tương đương 1 nghìn đồng để trừ trực tiếp cho đơn hàng sau. Thành viên hạng Vàng được giảm thêm 3 phần trăm phụ kiện và miễn phí vệ sinh máy định kỳ.
+
+## Mua trả góp lãi suất 0 phần trăm cần điều kiện gì?
+Khách hàng có thể mua trả góp lãi suất 0 phần trăm qua thẻ tín dụng của hơn 20 ngân hàng với đơn hàng từ 3 triệu đồng trở lên, kỳ hạn 6 hoặc 12 tháng. Không cần chứng minh thu nhập hay giữ giấy tờ gốc.
+
+## Có thu cũ đổi mới thiết bị không?
+TechMart có chương trình thu cũ đổi mới cho điện thoại, máy tính bảng và laptop. Nhân viên kỹ thuật tại cửa hàng sẽ định giá máy cũ trong 15 phút và hỗ trợ trợ giá thêm đến 1 triệu đồng khi lên đời máy mới.
+
+## Sử dụng mã giảm giá hoặc voucher như thế nào?
+Tại bước thanh toán, bạn nhập mã ưu đãi vào ô Mã giảm giá rồi bấm Áp dụng. Mỗi đơn hàng chỉ dùng được tối đa một mã giảm giá và không áp dụng đồng thời với chương trình thanh lý giá sốc.
+
+## Địa chỉ chi nhánh cửa hàng ở đâu và chỗ gửi xe, đậu xe?
+Cửa hàng chính của TechMart tọa lạc tại số 120 Nguyễn Trãi, quận Thanh Xuân, Hà Nội và số 45 Lê Lợi, quận 1, Thành phố Hồ Chí Minh. Cả hai cơ sở đều có bãi gửi xe máy miễn phí và chỗ đậu ô tô cho khách hàng.
